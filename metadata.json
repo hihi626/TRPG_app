@@ -1,0 +1,5 @@
+{
+  "name": "Arkham Investigator - AI Keeper",
+  "description": "A fully interactive Call of Cthulhu 7th Edition solo virtual tabletop powered by Gemini AI. Features dynamic mapping, automated rules, and an immersive Lovecraftian interface.",
+  "requestFramePermissions": []
+}
